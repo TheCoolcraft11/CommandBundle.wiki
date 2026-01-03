@@ -19,6 +19,6 @@
     - HTTP webhooks (if enabled).
 
 ## Getting Started
-1. Installation Guide
-2. Usage Guide
-3. Features
+1. [Installation Guide](https://github.com/TheCoolcraft11/CommandBundle/wiki/Installation-Guide)
+2. [Usage Guide](https://github.com/TheCoolcraft11/CommandBundle/wiki/Usage-Guide)
+3. [Features](https://github.com/TheCoolcraft11/CommandBundle/wiki/Features)
